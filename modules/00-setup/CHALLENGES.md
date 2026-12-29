@@ -21,6 +21,21 @@ They print a clear next step for each missing item.
 - both scripts run on a machine with nothing installed and on a ready machine, and print the right advice;
 - screenshots of both runs are in the PR.
 
+## Environment doctor
+Run the local diagnostic script:
+
+python scripts/doctor.py
+
+The script checks Pythin, Git, Power Platform CLI,
+optional Azure CLI, and required repository files.
+
+Results use Pass, WARN, and Fail.
+
+The scripts exits with code 0 when required checks pass.
+It exits with code 1 when a requirerd check fails.
+
+The script does not change the environment.
+
 **Hints:** [pac auth](https://learn.microsoft.com/en-us/power-platform/developer/cli/reference/auth).
 
 ## C00.2 Dev container for Codespaces
